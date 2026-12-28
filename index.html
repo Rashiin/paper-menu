@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff5230">
+<title>Corner Table | Menu</title>
+<meta property="og:title" content="Corner Table | Menu">
+<meta property="og:description" content="A demo menu made from one photo of a paper menu.">
+<meta property="og:image" content="https://rashiin.github.io/paper-menu/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/burger.webp" type="image/webp">
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-pic" src="img/pizza.webp" alt="">
+  <button id="lang" type="button"><span data-l="en">English</span><span data-l="es">Español</span></button>
+  <h1>Corner<br>Table</h1>
+  <p data-t="est"></p>
+</header>
+<nav id="tabs"></nav>
+<main id="menu"></main>
+<footer>
+  <p class="ask" data-t="ask"></p>
+  <p><span data-t="madeUp"></span> <a href="https://www.instagram.com/tryable.studio/" rel="noopener">@tryable.studio</a></p>
+</footer>
+
+<button id="bar" type="button" aria-haspopup="dialog" hidden>
+  <span id="bar-count"></span> <span id="bar-label" data-t="view"></span> <span id="bar-total"></span>
+</button>
+
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-top">
+    <h2 id="sheet-title" tabindex="-1"></h2>
+    <button id="close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <ul id="lines"></ul>
+  <p class="total"><span data-t="total"></span><strong id="total"></strong></p>
+  <p id="note"></p>
+  <button id="waiter" type="button"></button>
+</dialog>
+<p id="live" class="sr" aria-live="polite"></p>
+<script src="menu.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

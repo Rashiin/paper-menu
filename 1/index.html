@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Welcome to my homepage | the €1 version</title><style>html{overflow-x:hidden}
+*{box-sizing:border-box}body{margin:0;background:#c6ff00 repeating-linear-gradient(45deg,#0000 0 22px,#ff00d022 22px 44px);font:17px "Comic Sans MS","Comic Sans",cursive;color:#0000e0;text-align:center;overflow-x:hidden;min-height:100vh}
+h1{font-size:47px;line-height:.95;margin:12px 0 4px;color:#ff0090;text-shadow:3px 3px 0 #ff0,5px 5px 0 #00a;transform:rotate(-3deg)}
+.m{background:#00f;color:#ff0;padding:7px 0;overflow:hidden;white-space:nowrap;font-weight:700}.m span{display:inline-block;animation:m 9s linear infinite}@keyframes m{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+.pic{width:270px;height:150px;margin:14px 0 6px 18px;border:5px ridge #f0f;background:#fff;display:block;color:#333;font:15px Times;text-align:left}
+.b{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}button{font:inherit;cursor:pointer}
+#menu{font-size:31px;font-weight:700;padding:8px 24px;background:#f00;color:#ff0;border:7px outset #f99;margin:12px 0 6px 74px;display:block}
+small{font-size:9px;display:block;color:#393}.hit{display:inline-block;background:#000;color:#0f0;font:700 23px "Courier New";padding:3px 9px;letter-spacing:5px}
+.w{position:fixed;width:290px;background:#d4d0c8;border:3px outset #fff;color:#000;font:16px Tahoma,Verdana,sans-serif;text-align:left;box-shadow:5px 6px 0 #0006;z-index:5}.w b{display:flex;justify-content:space-between;align-items:center;background:#000080;color:#fff;padding:5px 7px}.w b button{padding:0 8px;font:700 15px Tahoma}.w p{margin:14px 12px}.w>button{margin:0 12px 12px;padding:6px 20px}
+.bar{height:20px;border:2px inset #fff;margin:0 12px 14px;background:#fff}.bar i{display:block;height:100%;width:3%;background:#000080}footer{font:12px Verdana;margin:16px 10px;color:#000}
+@media(prefers-reduced-motion:reduce){.m span,.b{animation:none}}</style></head><body>
+<div class="m"><span>*** WELCOME TO OUR RESTAURANT *** BEST FOOD IN THE WORLD *** CLOSED MONDAY (maybe) ***</span></div>
+<h1>CORNER TABLE!!!1</h1><p class="b" style="margin:2px;color:red;font-weight:700">UNDER CONSTRUCTION since 2009</p>
+<img class="pic" src="data:," alt="burger_FINAL_final2(1).jpg"><button id="menu">&gt;&gt; MENU &lt;&lt;</button><small>click only 1 time or it breaks. best viewed in 800x600</small>
+<p style="margin:10px">You are visitor <span class="hit">000007</span></p><p style="margin:0;font-size:14px">phone: ask Dave</p>
+<footer>A joke page: the "€1 website". Made-up restaurant.<br>Made by <a href="https://www.instagram.com/tryable.studio/">@tryable.studio</a>. <a href="../">See the good one</a></footer>
+<script>
+const T=[['Cookies','This site uses ALL the cookies.','OK'],['Newsletter','Join our newsletter to see the soup!','No, I hate soup'],['WINNER','You are our 7th visitor!!!','Claim nothing'],['Are you sure?','Do you really want to eat?','Maybe']],P=[[28,170],[78,262],[14,370],[88,452]];let n=0;
+function win(t,p,b,x,y,id){const w=document.createElement('div');w.className='w';w.setAttribute('role','dialog');w.setAttribute('aria-label',t);w.style.left=Math.min(x,innerWidth-296)+'px';w.style.top=y+'px';if(id)w.id=id;w.innerHTML='<b><span></span><button aria-label="Close">X</button></b><p></p>'+(b?'<button></button>':'<div class="bar"><i></i></div>');w.querySelector('span').textContent=t;w.querySelector('p').textContent=p;if(b)w.lastChild.textContent=b;for(const q of w.querySelectorAll('button'))q.onclick=()=>{w.remove()};document.body.append(w)}
+window.pop=()=>{const i=n++%T.length;win(...T[i],...P[i])};
+document.querySelector('#menu').onclick=()=>{document.querySelectorAll('.w').forEach(e=>e.remove());win('Downloading...','menu_new_OLD.pdf  (48 MB)\u2002Time left: 3 hours',0,55,250,'pdf')};
+if(!location.search.includes('film'))[900,2200,4000].forEach(t=>setTimeout(pop,t));
+</script></body></html>
